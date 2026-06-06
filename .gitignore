@@ -1,0 +1,5 @@
+# Local cat-audio dataset (binary MP3s; keep locally for eval)
+猫子语料/
+
+# macOS
+.DS_Store
